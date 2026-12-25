@@ -1,0 +1,13 @@
+/build/
+/tmp/
+/Handout/
+/Datasheet/
+*.xlsx
+*.launch
+.metadata/
+.vscode/
+*.su
+*.o
+*.elf
+*.hex
+__pycache__/
